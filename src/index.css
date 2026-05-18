@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Reglas optimizadas para la generación del reporte PDF */
+@media print {
+  body {
+    background-color: white;
+    color: black;
+    font-size: 11pt;
+  }
+  
+  /* Oculta los formularios, botones y alertas interactivas en el PDF */
+  .no-print {
+    display: none !important;
+  }
+  
+  /* Contenedor exclusivo de impresión */
+  .print-container {
+    display: block !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 8px 12px;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #f1f5f9 !important;
+    color: black !important;
+    font-weight: bold;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
